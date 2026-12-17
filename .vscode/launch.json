@@ -1,0 +1,51 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Dev",
+      "request": "launch",
+      "type": "dart",
+      "args": ["--flavor=dev"],
+      "toolArgs": [
+        "--dart-define=FLAVOR=dev",
+        "--dart-define=API_URL=http://10.0.2.2:3001/api",
+        "--dart-define=APP_NAME=Daily Needs Dev",
+        "--dart-define=ENABLE_LOGGING=true"
+      ]
+    },
+    {
+      "name": "Production",
+      "request": "launch",
+      "type": "dart",
+      "args": ["--flavor=prod"],
+      "toolArgs": [
+        "--dart-define=FLAVOR=prod",
+        "--dart-define=API_URL=https://api.dailyneeds.example.com/api",
+        "--dart-define=APP_NAME=Daily Needs",
+        "--dart-define=ENABLE_LOGGING=false"
+      ]
+    },
+    {
+      "name": "Dev (Web / Desktop)",
+      "request": "launch",
+      "type": "dart",
+      "toolArgs": [
+        "--dart-define=FLAVOR=dev",
+        "--dart-define=API_URL=http://localhost:3001/api",
+        "--dart-define=APP_NAME=Daily Needs Dev",
+        "--dart-define=ENABLE_LOGGING=true"
+      ]
+    },
+    {
+      "name": "Production (Web / Desktop)",
+      "request": "launch",
+      "type": "dart",
+      "toolArgs": [
+        "--dart-define=FLAVOR=prod",
+        "--dart-define=API_URL=https://api.dailyneeds.example.com/api",
+        "--dart-define=APP_NAME=Daily Needs",
+        "--dart-define=ENABLE_LOGGING=false"
+      ]
+    }
+  ]
+}
