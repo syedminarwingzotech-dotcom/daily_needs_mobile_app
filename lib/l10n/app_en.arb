@@ -1,0 +1,118 @@
+{
+  "@@locale": "en",
+  "appTitle": "Daily Needs",
+  "appTagline": "Indian favourites, delivered worldwide",
+  "devBadge": "DEV",
+  "loadingStoreConfiguration": "Loading store configuration...",
+  "serverUnreachable": "Server unreachable. You can retry or continue.",
+  "serverUnreachableWithUrl": "Server unreachable ({url}). You can retry or continue.",
+  "@serverUnreachableWithUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "Retry",
+  "continueAction": "Continue",
+  "welcomeTitle": "Welcome",
+  "welcomeBannerTitle": "Welcome to Daily Needs",
+  "welcomeBannerSubtitle": "Sign in for a better experience",
+  "welcomeBannerDescription": "Shop Indian favourites worldwide",
+  "skip": "Skip",
+  "signIn": "Sign in",
+  "createAccount": "Create account",
+  "browseAsGuest": "Browse as guest",
+  "countryAndCurrency": "Country & currency",
+  "trackYourOrder": "Track your order",
+  "helpCentre": "Help centre",
+  "privacyPolicy": "Privacy policy",
+  "tabHome": "Home",
+  "tabCategories": "Categories",
+  "tabSearch": "Search",
+  "tabCart": "Cart",
+  "tabAccount": "Account",
+  "cartTitle": "Shopping cart",
+  "accountTitle": "My Account",
+  "pressBackAgainToExit": "Press back again to exit",
+  "deliverToPrefix": "Deliver to: {countryLabel}",
+  "@deliverToPrefix": {
+    "placeholders": {
+      "countryLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "noCountryOptionsLoaded": "No country options loaded yet.",
+  "phaseReadyTitle": "{title} ready",
+  "@phaseReadyTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "architectureAlignedSubtitle": "Architecture aligned ({countryLabel}).",
+  "@architectureAlignedSubtitle": {
+    "placeholders": {
+      "countryLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "addToCart": "+ Add to cart",
+  "outOfStock": "Out of stock",
+  "itemCount": "{count} items",
+  "@itemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeShippingUnlocked": "You unlocked free shipping!",
+  "freeShippingRemaining": "Add {amount} more for free shipping",
+  "@freeShippingRemaining": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "somethingWentWrong": "Something went wrong",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "decreaseQuantity": "Decrease quantity",
+  "increaseQuantity": "Increase quantity",
+  "searchProductsBrandsHint": "Search products, brands...",
+  "seeAll": "See All",
+  "sectionTitleWithCountry": "{title} in {countryName}",
+  "@sectionTitleWithCountry": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "countryName": {
+        "type": "String"
+      }
+    }
+  },
+  "addedToCart": "Added {productTitle} to cart",
+  "@addedToCart": {
+    "placeholders": {
+      "productTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "homeEmptyTitle": "No home sections available",
+  "homeEmptySubtitle": "Pull down to refresh storefront content.",
+  "openingLink": "Opening {link}",
+  "@openingLink": {
+    "placeholders": {
+      "link": {
+        "type": "String"
+      }
+    }
+  }
+}

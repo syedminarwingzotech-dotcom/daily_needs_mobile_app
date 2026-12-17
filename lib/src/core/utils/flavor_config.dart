@@ -13,6 +13,7 @@ class FlavorConfig {
   final Flavor? flavor;
   final String appName;
   final String apiBaseUrl;
+  final String siteBaseUrl;
   final bool enableLogging;
 
   static FlavorConfig? _instance;
@@ -21,12 +22,14 @@ class FlavorConfig {
     Flavor? flavor,
     required String appName,
     required String apiBaseUrl,
+    String siteBaseUrl = '',
     required bool enableLogging,
   }) {
     _instance = FlavorConfig._internal(
       flavor: flavor,
       appName: appName,
       apiBaseUrl: apiBaseUrl,
+      siteBaseUrl: siteBaseUrl,
       enableLogging: enableLogging,
     );
     return _instance!;
@@ -36,6 +39,7 @@ class FlavorConfig {
     this.flavor,
     required this.appName,
     required this.apiBaseUrl,
+    required this.siteBaseUrl,
     required this.enableLogging,
   });
 
@@ -47,6 +51,15 @@ class FlavorConfig {
       );
     }
     return _instance!;
+  }
+
+  /// Base host for resolving relative `/uploads`, `/cdn`, and `/images` paths.
+  String get mediaBaseUrl {
+    final trimmed = apiBaseUrl.replaceAll(RegExp(r'/+$'), '');
+    if (trimmed.endsWith('/api')) {
+      return trimmed.substring(0, trimmed.length - 4);
+    }
+    return trimmed;
   }
 
   static bool isProduction() =>
@@ -64,11 +77,21 @@ class FlavorConfig {
 class FlavorValues {
   static const String devApiUrl = String.fromEnvironment(
     'API_URL',
-    defaultValue: 'http://10.0.2.2:3001/api',
+    defaultValue: 'http://192.168.1.8:3001/api',
   );
 
   static const String prodApiUrl = String.fromEnvironment(
     'API_URL',
-    defaultValue: 'https://api.dailyneeds.example.com/api',
+    defaultValue: 'https://dailyneedsworld.com/api',
+  );
+
+  static const String devSiteBaseUrl = String.fromEnvironment(
+    'SITE_BASE_URL',
+    defaultValue: 'http://localhost:3000',
+  );
+
+  static const String prodSiteBaseUrl = String.fromEnvironment(
+    'SITE_BASE_URL',
+    defaultValue: 'https://dailyneedsworld.com',
   );
 }

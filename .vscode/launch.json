@@ -8,7 +8,8 @@
       "args": ["--flavor=dev"],
       "toolArgs": [
         "--dart-define=FLAVOR=dev",
-        "--dart-define=API_URL=http://10.0.2.2:3001/api",
+        "--dart-define=API_URL=http://192.168.1.8:3001/api",
+        "--dart-define=SITE_BASE_URL=http://localhost:3000",
         "--dart-define=APP_NAME=Daily Needs Dev",
         "--dart-define=ENABLE_LOGGING=true"
       ]
@@ -20,7 +21,8 @@
       "args": ["--flavor=prod"],
       "toolArgs": [
         "--dart-define=FLAVOR=prod",
-        "--dart-define=API_URL=https://api.dailyneeds.example.com/api",
+        "--dart-define=API_URL=https://dailyneedsworld.com/api",
+        "--dart-define=SITE_BASE_URL=https://dailyneedsworld.com",
         "--dart-define=APP_NAME=Daily Needs",
         "--dart-define=ENABLE_LOGGING=false"
       ]
@@ -32,6 +34,7 @@
       "toolArgs": [
         "--dart-define=FLAVOR=dev",
         "--dart-define=API_URL=http://localhost:3001/api",
+        "--dart-define=SITE_BASE_URL=http://localhost:3000",
         "--dart-define=APP_NAME=Daily Needs Dev",
         "--dart-define=ENABLE_LOGGING=true"
       ]
@@ -42,7 +45,8 @@
       "type": "dart",
       "toolArgs": [
         "--dart-define=FLAVOR=prod",
-        "--dart-define=API_URL=https://api.dailyneeds.example.com/api",
+        "--dart-define=API_URL=https://dailyneedsworld.com/api",
+        "--dart-define=SITE_BASE_URL=https://dailyneedsworld.com",
         "--dart-define=APP_NAME=Daily Needs",
         "--dart-define=ENABLE_LOGGING=false"
       ]
